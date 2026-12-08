@@ -1,3 +1,4 @@
+
 {
   "nbformat": 4,
   "nbformat_minor": 0,
@@ -2325,3 +2326,6 @@
     }
   ]
 }
+
+رابط الكود 
+He, J., Zhu, K., Guo, H., Fang, J., Hua, Z., Jia, Y., Tang, M., Chua, T.-S., & Wang, J. (2025). Cracking the code of hallucination in LVLMs with vision-aware head divergence. In W. Che, J. Nabende, E. Shutova, & M. T. Pilehvar (Eds.), Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Vol. 1: Long Papers) (pp. 3488–3501). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.acl-long.175
